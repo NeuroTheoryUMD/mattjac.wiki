@@ -1,6 +1,6 @@
 Within 'screen' on remote machine, run the jupyter notebook mapped to a particular port of your choice:
 
-`jupyter notebook --no-browser --port=4567`
+`jupyter lab --no-browser --port=4567`
 
 SSH tunnel on local machine to the same port(s):
 
